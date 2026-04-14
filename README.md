@@ -15,6 +15,4 @@
 
 ---
 
-<img align="left" alt="junghans' Github Stats" src="https://github-readme-stats.vercel.app/api?username=junghans&show_icons=true&hide_border=true" />
-
 [website]: https://www.compphys.de
